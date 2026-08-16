@@ -5,36 +5,6 @@
 
 
 
-
-
-
-
-nginx-repo/
-
-
-├── nginx-source
-
-│   └── nginx-1.30.4.tar.gz
-
-├── repo
-
-│   ├── conf
-
-│   └── pool
-
-│       └── main
-
-│           └── nginx
-
-├── scripts
-
-│   ├── bootstrap.sh
-
-│   └── build-nginx.sh
-
-└── Vagrantfile
-
-
 2. Помести каталог в любое место
 
 3. Подними VM:
