@@ -23,6 +23,6 @@ ______________________________________________________________
    
 6. Проверь работу nginx:
 
-   <img width="1093" height="956" alt="Снимок экрана от 2026-08-16 11-56-29" src="https://github.com/user-attachments/assets/188b846f-6393-411f-b01b-a4869c77a843" />
+<img width="1280" height="430" alt="Снимок экрана от 2026-08-16 12-06-43" src="https://github.com/user-attachments/assets/e2a6016e-0a7d-44f7-8cb4-ec7c416ed4b4" />
 
-         nginx -v
+      sudo systemctl status nginx.service
