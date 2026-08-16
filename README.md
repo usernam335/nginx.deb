@@ -3,6 +3,7 @@
 1. Cкачай каталог nginx-repo.
    Дерево каталога:
 
+<img width="453" height="317" alt="Снимок экрана от 2026-08-16 11-36-12" src="https://github.com/user-attachments/assets/178014cc-eaeb-41d1-8235-40b30fdec4cd" />
 
 
 2. Помести каталог в любое место
