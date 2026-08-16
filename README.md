@@ -2,6 +2,13 @@
 
 1. Cкачай каталог nginx-repo.
    Дерево каталога:
+
+
+
+
+
+
+
 nginx-repo/
 ├── nginx-source
 │   └── nginx-1.30.4.tar.gz
@@ -14,6 +21,19 @@ nginx-repo/
 │   ├── bootstrap.sh
 │   └── build-nginx.sh
 └── Vagrantfile
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 2. Помести каталог в любое место
 
